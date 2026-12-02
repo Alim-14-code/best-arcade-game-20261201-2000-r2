@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HIVE GUARD — an arcade game</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    min-height: 100%;
+    background: linear-gradient(180deg, #8fd4ff 0%, #fff3c4 100%);
+    font-family: "Segoe UI", Arial, sans-serif;
+  }
+  body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    padding: 16px;
+    box-sizing: border-box;
+  }
+  #game {
+    width: 1200px;
+    height: 800px;
+    max-width: calc(100vw - 32px);
+    max-height: calc(100vh - 32px);
+    aspect-ratio: 1200 / 800;
+    border-radius: 18px;
+    box-shadow: 0 18px 50px rgba(32, 48, 63, 0.35);
+    background: #8fd4ff;
+    touch-action: none;
+  }
+  #status {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+  }
+</style>
+</head>
+<body>
+<canvas id="game" width="1200" height="800" aria-label="Hive Guard arcade game"></canvas>
+<p id="status" aria-live="polite"></p>
+<script type="module" src="./src/boot.js"></script>
+</body>
+</html>
